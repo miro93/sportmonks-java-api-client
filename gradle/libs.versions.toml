@@ -1,9 +1,9 @@
 [versions]
-helidon = "27.0.0"
+helidon = "27.0.3"
 junit = "6.1.3"
 junit-platform = "6.1.3"
 assertj = "3.27.7"
-wiremock = "3.13.2"
+wiremock = "3.13.3"
 
 [libraries]
 helidon-json-binding = { module = "io.helidon.json:helidon-json-binding", version.ref = "helidon" }
@@ -17,5 +17,5 @@ wiremock = { module = "org.wiremock:wiremock", version.ref = "wiremock" }
 
 [plugins]
 vanniktech-mavenPublish = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
-graalvm-native = { id = "org.graalvm.buildtools.native", version = "1.1.14" }
-cyclonedx-bom = { id = "org.cyclonedx.bom", version = "3.5.1" }
+graalvm-native = { id = "org.graalvm.buildtools.native", version = "1.1.21" }
+cyclonedx-bom = { id = "org.cyclonedx.bom", version = "3.6.1" }
